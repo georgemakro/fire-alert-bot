@@ -1,0 +1,6 @@
+{
+  "token": "ΒΑΛΕ_TOKEN_ΕΔΩ",
+  "channel_id": 123456789,
+  "areas": ["Βοιωτία", "Αττική"],
+  "alert_role": "@everyone"
+}
